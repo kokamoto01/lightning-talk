@@ -1,3 +1,9 @@
 {
-  "slidev.port": 3030
+  "slidev.port": 3030,
+  "slidev.include": [
+    "**/slides.md",
+    "slidev/test.md",
+    "src/slides/20251127.md",
+    "slidev/src/slides/20251127.md"
+  ]
 }
