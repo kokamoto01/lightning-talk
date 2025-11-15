@@ -1,0 +1,17 @@
+{
+  "name": "lightning-talk",
+  "image": "mcr.microsoft.com/vscode/devcontainers/base:bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {},
+    // Anthropic official devcontainers: https://github.com/anthropics/devcontainer-features/tree/main/src/claude-code
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
+  },
+  "mounts": [
+    // AI Agent settings (global)
+    "source=${localEnv:HOME}/.cursor,target=/home/vscode/.cursor,type=bind,consistency=cached",
+    "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind,consistency=cached"
+  ],
+  "extensions": [
+    "antfu.slidev"
+  ]
+}
